@@ -1,0 +1,93 @@
+body {
+    background-color:white;
+    font-family: 'Helvetica', 'Arial', sans-serif;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+}
+
+/* Navigation Bar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 5%;
+    background-color: gray;
+}
+
+.logo {
+    font-size:50px;
+    font-weight: bold;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 20px;
+    opacity: 0.8;
+    
+}
+.nav-links a:hover {
+    opacity: 1;
+       border: 2px;
+}
+.container {
+    max-width: 800px;
+    width: 100%;
+}
+
+.card {
+    background-color: #eeeeee; /* Light grey card background */
+    border: 4px solid #d1bdc4; /* Muted pink border */
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    padding: 25px;
+    margin-bottom: 50px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.card.reverse {
+    flex-direction: row;
+}
+
+.image-container {
+    flex: 1;
+}
+
+.image-container img {
+    width: 100%;
+    max-width: 250px;
+    border-radius: 15px;
+    display: block;
+    object-fit: cover;
+}
+
+.content {
+    flex: 2;
+    padding: 0 30px;
+}
+
+h2 {
+    color: #f06292; /* Bright pink title */
+    margin-top: 0;
+    font-size: 24px;
+}
+
+p {
+    color: #444;
+    line-height: 1.6;
+    font-size: 16px;
+}
+
+/* Responsive adjustments for mobile */
+@media (max-width: 600px) {
+    .card, .card.reverse {
+        flex-direction: column;
+        text-align: center;
+    }
+    .content {
+        padding: 20px 0 0 0;
+    }
+}

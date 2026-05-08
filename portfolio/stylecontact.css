@@ -1,0 +1,105 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color:#DDD0C8;
+    font-family: 'Helvetica', 'Arial', sans-serif;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+}
+
+/* Navigation Bar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 5%;
+    background-color: #323232;
+}
+
+.logo {
+    font-size:20px;
+    font-weight: bold;
+    color: #DDD0C8;
+}
+
+.nav-links a {
+    color: #DDD0C8;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 15px;
+    opacity: 0.8;
+    
+}
+.nav-links a:hover {
+    opacity: 1;
+       border: 2px;
+}
+
+.skills-section {
+    width: 90%;
+    max-width: 1200px;
+    text-align: center;
+}
+
+.header-content h1 {
+    color: #323232; /* Darker red/burgundy title */
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    margin-top: 50px;
+    padding-left: 150px;
+}
+
+.subtitle {
+    color: #323232; /* Muted brown subtitle */
+    font-size: 1rem;
+    margin-bottom: 50px;
+      padding-left: 150px;
+}
+
+/* Skills Grid Layout */
+.skills-grid {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap; /* Allows cards to wrap on smaller screens */
+      padding-left: 150px;
+}
+
+/* Individual Card Styling */
+.skill-card {
+    background-color:white;
+    padding: 30px 20px;
+    width: 220px;
+    border-radius: 15px;
+    text-align: left;
+    /* Soft shadow effect */
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05); 
+    transition: transform 0.3s ease;
+}
+
+/* Hover effect for a bit of polish */
+.skill-card:hover {
+    transform: translateY("-5px");
+    background-color: gray;
+}
+
+.skill-card h3   {
+    color: #323232;
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+    line-height: 1.3;
+    text-align: center;
+}
+
+.skill-card p {
+    color: #323232;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    text-align: center;
+}
